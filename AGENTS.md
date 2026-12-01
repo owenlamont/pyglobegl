@@ -169,6 +169,7 @@ force `--host 0.0.0.0`, which can break localhost forwarding).
 
   - Copy the tokenized URL from the logs, then open:
     - `http://127.0.0.1:8890/lab/tree/examples/jupyter_demo.ipynb?token=<TOKEN>`
+
   - Run the first cell and confirm the globe renders.
 
 ## UI Tests
