@@ -59,14 +59,14 @@ hooks = [
 
 [[repos]]
 repo = "https://github.com/astral-sh/ty-pre-commit"
-rev = "v0.0.112"
+rev = "v1.2.0"
 hooks = [
   { id = "ty" }
 ]
 
 [[repos]]
 repo = "https://github.com/rvben/rumdl-pre-commit"
-rev = "v0.3.8"
+rev = "v0.3.10"
 hooks = [
   { id = "rumdl" }
 ]
@@ -100,14 +100,14 @@ hooks = [
 
 [[repos]]
 repo = "https://github.com/biomejs/pre-commit"
-rev = "v2.6.9"
+rev = "v2.6.10"
 hooks = [
   { id = "biome-check" }
 ]
 
 [[repos]]
 repo = "https://github.com/adhtruong/mirrors-typos"
-rev = "v1.52.2"
+rev = "v1.53.0"
 hooks = [
   {
     id = "typos",
