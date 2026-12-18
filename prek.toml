@@ -59,21 +59,21 @@ hooks = [
 
 [[repos]]
 repo = "https://github.com/astral-sh/ty-pre-commit"
-rev = "v1.2.0"
+rev = "v1.4.0"
 hooks = [
   { id = "ty" }
 ]
 
 [[repos]]
 repo = "https://github.com/rvben/rumdl-pre-commit"
-rev = "v0.3.10"
+rev = "v0.4.2"
 hooks = [
   { id = "rumdl" }
 ]
 
 [[repos]]
 repo = "https://github.com/charliermarsh/ruff-pre-commit"
-rev = "v0.17.6"
+rev = "v0.17.7"
 hooks = [
   {
     id = "ruff-check",
